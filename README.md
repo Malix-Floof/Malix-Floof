@@ -1,4 +1,4 @@
-![Image](https://github.com/user-attachments/assets/5f2d2b12-d836-424c-876f-cb0c9a5d9144) 
+![Image](https://github.com/user-attachments/assets/85e0e22a-9965-44ba-89f8-20701e91a7c4)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Disnake](https://img.shields.io/badge/Disnake-5865F2?style=for-the-badge&logo=discord&logoColor=white)
